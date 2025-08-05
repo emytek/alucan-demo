@@ -2260,9 +2260,9 @@ const ProductionOrderPage: React.FC<ProductionOrderProps> = ({ onPrint }) => {
                               <option value="" disabled>
                                 Select Shift
                               </option>
-                              <option value="M">M</option>
-                              <option value="A">A</option>
-                              <option value="N">N</option>
+                              <option value="M">Morining</option>
+                              <option value="A">Afternoon</option>
+                              <option value="N">Night</option>
                             </select>
                           </div>
                         </div>
@@ -2410,9 +2410,9 @@ const ProductionOrderPage: React.FC<ProductionOrderProps> = ({ onPrint }) => {
                                     disabled={isCancelled}
                                     className="w-20 p-2 rounded-md border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-900 focus:outline-none focus:ring-2 focus:ring-blue-500"
                                   >
-                                    <option value="M">M</option>
-                                    <option value="A">A</option>
-                                    <option value="N">N</option>
+                                    <option value="M">Morning</option>
+                                    <option value="A">Afternoon</option>
+                                    <option value="N">Night</option>
                                   </select>
                                 ) : (
                                   currentDetail.Shift
